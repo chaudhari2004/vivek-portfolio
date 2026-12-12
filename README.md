@@ -13,11 +13,11 @@ For a local development server (optional):
 - Visit: http://localhost:8000
 
 ## Customize
-- Profile photo: `assets/vivek-chaudhari.jpg`
-- Resume PDF: `assets/Vivek_Chaudhari_Resume.pdf`
+- Profile photo: `vivek-chaudhari.jpg`
+- Resume PDF: `Vivek_Chaudhari_Resume.pdf`
 - Main page: `index.html`
-- Styling: `assets/css/style.css`
-- Interactions: `assets/js/script.js`
+- Styling: `style.css`
+- Interactions: `script.js`
 
 ## Notes
 - Bootstrap and Bootstrap Icons are loaded from CDN, so an internet connection is needed for those libraries and Google Fonts.
