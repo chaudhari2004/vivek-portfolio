@@ -17,9 +17,10 @@ if (yearElement) {
 /* 2. ANIMATED ROLE TEXT */
 
 const roles = [
-    "Data Analytics",
+    "Full Stack Development",
     "Python Development",
-    "Power BI & SQL",
+    "React.js Development",
+    "Data Analytics",
     "AWS & Cloud",
     "Web Development"
 ];
@@ -93,7 +94,8 @@ navLinks.forEach(link => {
 
         if (
             navMenu &&
-            navMenu.classList.contains("show")
+            navMenu.classList.contains("show") &&
+            typeof bootstrap !== "undefined"
         ) {
 
             bootstrap.Collapse
@@ -109,11 +111,13 @@ navLinks.forEach(link => {
 
 /* 5. NAVBAR ACTIVE LINK */
 
-const sections = document.querySelectorAll("header[id], main section[id]");
+const sections = document.querySelectorAll(
+    "header[id], main section[id]"
+);
 
 const navbarLinks = document.querySelectorAll(".nav-link");
 
-window.addEventListener("scroll", () => {
+function updateActiveNavLink() {
 
     let currentSection = "";
 
@@ -143,18 +147,83 @@ window.addEventListener("scroll", () => {
 
     });
 
+}
+
+window.addEventListener("scroll", updateActiveNavLink);
+
+updateActiveNavLink();
+
+
+/* 6. PROJECT CATEGORY FILTER */
+
+const filterButtons = document.querySelectorAll(
+    ".project-filter-btn"
+);
+
+const projectItems = document.querySelectorAll(
+    ".project-item"
+);
+
+filterButtons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        // Get selected category
+        const selectedFilter = button.dataset.filter;
+
+        // Update active button
+        filterButtons.forEach(btn => {
+
+            btn.classList.remove("active");
+
+            btn.setAttribute("aria-pressed", "false");
+
+        });
+
+        button.classList.add("active");
+
+        button.setAttribute("aria-pressed", "true");
+
+
+        // Filter project cards
+        projectItems.forEach(project => {
+
+            const categories = project.dataset.category.split(" ");
+
+            if (
+                selectedFilter === "all" ||
+                categories.includes(selectedFilter)
+            ) {
+
+                project.style.display = "";
+
+                project.classList.remove("filter-hidden");
+
+            } else {
+
+                project.style.display = "none";
+
+                project.classList.add("filter-hidden");
+
+            }
+
+        });
+
+    });
+
 });
 
 
-/* 6. PROJECT CARD REVEAL ANIMATION */
+/* 7. PROJECT CARD REVEAL ANIMATION */
 
-const projectCards = document.querySelectorAll(
+const animatedElements = document.querySelectorAll(
     ".project-card, .skill-card, .education-card, .timeline-item"
 );
 
 if ("IntersectionObserver" in window) {
 
     const observer = new IntersectionObserver(
+
         (entries, observer) => {
 
             entries.forEach(entry => {
@@ -170,17 +239,32 @@ if ("IntersectionObserver" in window) {
             });
 
         },
+
         {
             threshold: 0.12
         }
+
     );
 
-    projectCards.forEach(card => {
+    animatedElements.forEach(element => {
 
-        card.classList.add("reveal");
+        element.classList.add("reveal");
 
-        observer.observe(card);
+        observer.observe(element);
+
+    });
+
+} else {
+
+    animatedElements.forEach(element => {
+
+        element.classList.add("visible");
 
     });
 
 }
+
+
+/* ==========================================
+   END OF PORTFOLIO JAVASCRIPT
+========================================== */
