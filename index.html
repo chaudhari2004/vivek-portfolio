@@ -13,7 +13,6 @@
         content="Vivek Chaudhari, Python Developer, Full Stack Developer, React Developer, Data Analyst, AWS, Portfolio">
 
     <meta name="author" content="Vivek Chaudhari">
-
     <meta name="theme-color" content="#ffffff">
 
     <title>Vivek Chaudhari | Developer Portfolio</title>
@@ -39,7 +38,7 @@
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
 
-    <!-- Profile Image Styling -->
+    <!-- Profile Image and Project Layout -->
     <style>
         .portrait-area {
             width: 100%;
@@ -68,14 +67,26 @@
             display: block;
         }
 
+        .project-item {
+            display: flex;
+        }
+
         .project-card {
+            width: 100%;
             height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card .skill-tags {
+            margin-top: auto;
         }
 
         .project-link {
             display: inline-flex;
             align-items: center;
             gap: 8px;
+            margin-top: 18px;
         }
 
         @media (max-width: 768px) {
@@ -186,7 +197,6 @@
                     <div class="eyebrow">
 
                         <span class="status-dot"></span>
-
                         OPEN TO OPPORTUNITIES
 
                     </div>
@@ -230,15 +240,12 @@
                         <a href="#projects" class="btn btn-primary-custom">
 
                             Explore Projects
-
                             <i class="bi bi-arrow-up-right"></i>
 
                         </a>
 
                         <a href="#contact" class="btn btn-outline-custom">
-
                             Contact Me
-
                         </a>
 
                     </div>
@@ -285,7 +292,6 @@
                     <div class="portrait-area">
 
                         <div class="portrait-orbit orbit-one"></div>
-
                         <div class="portrait-orbit orbit-two"></div>
 
                         <div class="portrait-frame">
@@ -300,7 +306,6 @@
                         <div class="floating-chip chip-one">
 
                             <i class="bi bi-database"></i>
-
                             SQL · Python
 
                         </div>
@@ -308,7 +313,6 @@
                         <div class="floating-chip chip-two">
 
                             <i class="bi bi-cloud"></i>
-
                             AWS · Cloud
 
                         </div>
@@ -316,7 +320,6 @@
                         <div class="portrait-caption">
 
                             <strong>Curious Mind.</strong>
-
                             <small>Continuous Learner.</small>
 
                         </div>
@@ -388,7 +391,6 @@
                             <div>
 
                                 <strong>2022–2026</strong>
-
                                 <small>B.Tech · Data Science</small>
 
                             </div>
@@ -396,7 +398,6 @@
                             <div>
 
                                 <strong>7.43 / 10</strong>
-
                                 <small>Graduation CGPA</small>
 
                             </div>
@@ -959,147 +960,42 @@
 
                 <div class="row g-4 mt-3" id="projectGrid">
 
-                    <!-- TIC TAC TOE -->
-<div class="project-item" data-category="fullstack">
-    <div class="project-card">
-        <h3>TicTacPro – Interactive Game</h3>
-        <p>
-            A responsive Tic-Tac-Toe web application with two-player
-            gameplay, winner detection, draw detection and restart
-            functionality using Flask and JavaScript.
-        </p>
-        <div class="project-tech">
-            <span>Python</span>
-            <span>Flask</span>
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-        </div>
-        <a href="https://github.com/chaudhari2004/tic-tac-toe-web"
-           target="_blank" class="project-link">
-            View Project <i class="bi bi-arrow-up-right"></i>
-        </a>
-    </div>
-</div>
 
-<!-- EXPENSE TRACKER -->
-<div class="project-item" data-category="fullstack">
-    <div class="project-card">
-        <h3>ExpenseFlow – Personal Finance Tracker</h3>
-        <p>
-            A responsive expense management application to track
-            income, expenses, transactions and balance with
-            LocalStorage support.
-        </p>
-        <div class="project-tech">
-            <span>HTML5</span>
-            <span>CSS3</span>
-            <span>JavaScript</span>
-            <span>LocalStorage</span>
-        </div>
-        <a href="https://github.com/chaudhari2004/Expense_Tracker-Web-App"
-           target="_blank" class="project-link">
-            View Project <i class="bi bi-arrow-up-right"></i>
-        </a>
-    </div>
-</div>
+                    <!-- 1. JARVIS AI -->
 
-<!-- STUDENT ATTENDANCE -->
-<div class="project-item" data-category="fullstack">
-    <div class="project-card">
-        <h3>AttendEase – Student Attendance Manager</h3>
-        <p>
-            A student attendance management application featuring
-            CRUD operations, attendance tracking, LocalStorage
-            and CSV/PDF report generation.
-        </p>
-        <div class="project-tech">
-            <span>HTML5</span>
-            <span>CSS3</span>
-            <span>JavaScript</span>
-            <span>Bootstrap</span>
-        </div>
-        <a href="https://github.com/chaudhari2004/student-attendance-management-system"
-           target="_blank" class="project-link">
-            View Project <i class="bi bi-arrow-up-right"></i>
-        </a>
-    </div>
-</div>
-
-<!-- AWS ATTENDANCE APP -->
-<div class="project-item" data-category="cloud">
-    <div class="project-card">
-        <h3>CloudAttend – AWS Attendance Deployment</h3>
-        <p>
-            An AWS-focused attendance application repository
-            containing deployment configuration and build
-            specifications for a cloud deployment workflow.
-        </p>
-        <div class="project-tech">
-            <span>AWS</span>
-            <span>CI/CD</span>
-            <span>BuildSpec</span>
-            <span>AppSpec</span>
-        </div>
-        <a href="https://github.com/chaudhari2004/Attendence-app-aws"
-           target="_blank" class="project-link">
-            View Project <i class="bi bi-arrow-up-right"></i>
-        </a>
-    </div>
-</div>
-
-
-                    <!-- JARVIS AI -->
-
-                    <div
-                        class="col-md-6 project-item"
-                        data-category="python">
+                    <div class="col-md-6 project-item"
+                         data-category="python">
 
                         <article class="project-card">
 
                             <div class="project-art art-blue">
-
                                 <i class="bi bi-robot"></i>
-
                                 <span>AI VOICE ASSISTANT</span>
-
                             </div>
 
-                            <h3>
-                                Jarvis AI – Desktop Assistant
-                            </h3>
+                            <h3>Jarvis AI – Desktop Assistant</h3>
 
                             <p>
-
                                 A Python-based desktop voice assistant
                                 that automates everyday computer tasks
-                                through voice commands.
-
-                                Supports speech recognition, voice responses,
-                                weather updates, email management,
-                                web browsing and desktop automation.
-
+                                through voice commands. Supports speech
+                                recognition, voice responses, weather
+                                updates, email management and desktop
+                                automation.
                             </p>
 
                             <div class="project-result">
-
                                 <strong>Python AI</strong>
-
-                                <span>
-                                    Voice-controlled desktop automation
-                                </span>
-
+                                <span>Voice-controlled desktop automation</span>
                             </div>
 
                             <div class="skill-tags">
-
                                 <span>Python</span>
                                 <span>SpeechRecognition</span>
                                 <span>Pyttsx3</span>
                                 <span>PyAutoGUI</span>
                                 <span>OpenWeather API</span>
                                 <span>SMTP / IMAP</span>
-
                             </div>
 
                             <a
@@ -1109,7 +1005,6 @@
                                 class="project-link">
 
                                 View Project
-
                                 <i class="bi bi-arrow-up-right"></i>
 
                             </a>
@@ -1119,58 +1014,47 @@
                     </div>
 
 
-                    <!-- MEDIPULSE -->
+                    <!-- 2. TIC TAC TOE -->
 
-                    <div
-                        class="col-md-6 project-item"
-                        data-category="analytics">
+                    <div class="col-md-6 project-item"
+                         data-category="fullstack">
 
                         <article class="project-card">
 
-                            <div class="project-art art-blue">
-
-                                <i class="bi bi-heart-pulse"></i>
-
-                                <span>HEALTHCARE ANALYTICS</span>
-
+                            <div class="project-art art-violet">
+                                <i class="bi bi-grid-3x3"></i>
+                                <span>INTERACTIVE WEB GAME</span>
                             </div>
 
-                            <h3>MediPulse</h3>
+                            <h3>TicTacPro – Interactive Game</h3>
 
                             <p>
-
-                                Healthcare analytics dashboard
-                                analyzing patient, billing and
-                                length-of-stay data using Power BI.
-
+                                An interactive Tic-Tac-Toe web application
+                                featuring two-player gameplay, winner
+                                detection, draw detection and game restart
+                                functionality.
                             </p>
 
                             <div class="project-result">
-
-                                <strong>55.5K+</strong>
-
-                                <span>
-                                    Healthcare records analyzed
-                                </span>
-
+                                <strong>Web Application</strong>
+                                <span>Interactive two-player gameplay</span>
                             </div>
 
                             <div class="skill-tags">
-
-                                <span>Power BI</span>
-                                <span>Excel</span>
-                                <span>Data Cleaning</span>
-
+                                <span>Python</span>
+                                <span>Flask</span>
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
                             </div>
 
                             <a
-                                href="https://github.com/chaudhari2004/MediPulse-Healthcare-Analytics-DashBoard"
+                                href="https://github.com/chaudhari2004/tic-tac-toe-web"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 class="project-link">
 
                                 View Project
-
                                 <i class="bi bi-arrow-up-right"></i>
 
                             </a>
@@ -1180,50 +1064,138 @@
                     </div>
 
 
-                    <!-- FOODSHARE -->
+                    <!-- 3. EXPENSE TRACKER -->
 
-                    <div
-                        class="col-md-6 project-item"
-                        data-category="python fullstack">
+                    <div class="col-md-6 project-item"
+                         data-category="fullstack">
+
+                        <article class="project-card">
+
+                            <div class="project-art art-green">
+                                <i class="bi bi-wallet2"></i>
+                                <span>PERSONAL FINANCE MANAGEMENT</span>
+                            </div>
+
+                            <h3>ExpenseFlow – Expense Tracker</h3>
+
+                            <p>
+                                A personal finance management application
+                                designed to track income, expenses and
+                                transactions while maintaining financial
+                                balance and storing data locally.
+                            </p>
+
+                            <div class="project-result">
+                                <strong>Expense Management</strong>
+                                <span>Income and transaction tracking</span>
+                            </div>
+
+                            <div class="skill-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>LocalStorage</span>
+                            </div>
+
+                            <a
+                                href="https://github.com/chaudhari2004/Expense_Tracker-Web-App"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="project-link">
+
+                                View Project
+                                <i class="bi bi-arrow-up-right"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- 4. STUDENT ATTENDANCE -->
+
+                    <div class="col-md-6 project-item"
+                         data-category="fullstack">
+
+                        <article class="project-card">
+
+                            <div class="project-art art-cyan">
+                                <i class="bi bi-mortarboard"></i>
+                                <span>STUDENT MANAGEMENT SYSTEM</span>
+                            </div>
+
+                            <h3>AttendEase – Student Attendance Manager</h3>
+
+                            <p>
+                                A student management application featuring
+                                student record management, CRUD operations,
+                                attendance tracking, search functionality
+                                and report generation.
+                            </p>
+
+                            <div class="project-result">
+                                <strong>Student Management</strong>
+                                <span>Attendance and record management</span>
+                            </div>
+
+                            <div class="skill-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>Bootstrap</span>
+                                <span>LocalStorage</span>
+                            </div>
+
+                            <a
+                                href="https://github.com/chaudhari2004/student-attendance-management-system"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="project-link">
+
+                                View Project
+                                <i class="bi bi-arrow-up-right"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- 5. FOODSHARE -->
+
+                    <div class="col-md-6 project-item"
+                         data-category="python fullstack">
 
                         <article class="project-card">
 
                             <div class="project-art art-pink">
-
                                 <i class="bi bi-recycle"></i>
-
                                 <span>COMMUNITY FOOD SHARING</span>
-
                             </div>
 
-                            <h3>FoodShare</h3>
+                            <h3>FoodShare – Food Donation Platform</h3>
 
                             <p>
-
-                                A food donation platform connecting
-                                donors and recipients to redistribute
-                                surplus food and reduce food waste.
-
+                                A food donation platform connecting donors
+                                and recipients to redistribute surplus food
+                                and reduce food waste. Includes user
+                                management, food listings and donation
+                                workflows.
                             </p>
 
                             <div class="project-result">
-
-                                <strong>Flask</strong>
-
-                                <span>
-                                    Donor and recipient workflows
-                                </span>
-
+                                <strong>Flask Application</strong>
+                                <span>Donor and recipient workflows</span>
                             </div>
 
                             <div class="skill-tags">
-
                                 <span>Python</span>
                                 <span>Flask</span>
                                 <span>MySQL</span>
                                 <span>Bootstrap</span>
                                 <span>JavaScript</span>
-
                             </div>
 
                             <a
@@ -1233,7 +1205,6 @@
                                 class="project-link">
 
                                 View Project
-
                                 <i class="bi bi-arrow-up-right"></i>
 
                             </a>
@@ -1243,49 +1214,85 @@
                     </div>
 
 
-                    <!-- RIDELENS -->
+                    <!-- 6. MEDIPULSE -->
 
-                    <div
-                        class="col-md-6 project-item"
-                        data-category="analytics">
+                    <div class="col-md-6 project-item"
+                         data-category="analytics">
+
+                        <article class="project-card">
+
+                            <div class="project-art art-blue">
+                                <i class="bi bi-heart-pulse"></i>
+                                <span>HEALTHCARE ANALYTICS</span>
+                            </div>
+
+                            <h3>MediPulse – Healthcare Analytics</h3>
+
+                            <p>
+                                A healthcare analytics dashboard analyzing
+                                patient, billing and length-of-stay data
+                                using Power BI to generate meaningful
+                                business insights.
+                            </p>
+
+                            <div class="project-result">
+                                <strong>55.5K+</strong>
+                                <span>Healthcare records analyzed</span>
+                            </div>
+
+                            <div class="skill-tags">
+                                <span>Power BI</span>
+                                <span>Excel</span>
+                                <span>Data Cleaning</span>
+                                <span>DAX</span>
+                            </div>
+
+                            <a
+                                href="https://github.com/chaudhari2004/MediPulse-Healthcare-Analytics-DashBoard"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="project-link">
+
+                                View Project
+                                <i class="bi bi-arrow-up-right"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- 7. RIDELENS -->
+
+                    <div class="col-md-6 project-item"
+                         data-category="analytics">
 
                         <article class="project-card">
 
                             <div class="project-art art-violet">
-
                                 <i class="bi bi-car-front"></i>
-
                                 <span>TRANSPORT ANALYTICS</span>
-
                             </div>
 
-                            <h3>RideLens</h3>
+                            <h3>RideLens – Ride Analytics Dashboard</h3>
 
                             <p>
-
-                                Transportation analytics project
-                                exploring bookings, revenue,
-                                cancellations and ride trends.
-
+                                A transportation analytics project exploring
+                                bookings, revenue, cancellations and ride
+                                trends to understand business performance.
                             </p>
 
                             <div class="project-result">
-
                                 <strong>100K+</strong>
-
-                                <span>
-                                    Ride records analyzed
-                                </span>
-
+                                <span>Ride records analyzed</span>
                             </div>
 
                             <div class="skill-tags">
-
                                 <span>SQL</span>
                                 <span>Python</span>
                                 <span>Power BI</span>
                                 <span>DAX</span>
-
                             </div>
 
                             <a
@@ -1295,7 +1302,6 @@
                                 class="project-link">
 
                                 View GitHub
-
                                 <i class="bi bi-arrow-up-right"></i>
 
                             </a>
@@ -1305,48 +1311,35 @@
                     </div>
 
 
-                    <!-- MANUFLOW -->
+                    <!-- 8. MANUFLOW -->
 
-                    <div
-                        class="col-md-6 project-item"
-                        data-category="analytics">
+                    <div class="col-md-6 project-item"
+                         data-category="analytics">
 
                         <article class="project-card">
 
                             <div class="project-art art-green">
-
                                 <i class="bi bi-gear-wide-connected"></i>
-
                                 <span>MANUFACTURING ANALYTICS</span>
-
                             </div>
 
-                            <h3>ManuFlow</h3>
+                            <h3>ManuFlow – Manufacturing Analytics</h3>
 
                             <p>
-
-                                Manufacturing performance dashboard
-                                analyzing production, quality
-                                and cost indicators.
-
+                                A manufacturing performance dashboard
+                                analyzing production, quality and cost
+                                indicators to support data-driven decisions.
                             </p>
 
                             <div class="project-result">
-
                                 <strong>50K+</strong>
-
-                                <span>
-                                    Operational records analyzed
-                                </span>
-
+                                <span>Operational records analyzed</span>
                             </div>
 
                             <div class="skill-tags">
-
                                 <span>Power BI</span>
                                 <span>DAX</span>
                                 <span>SQL</span>
-
                             </div>
 
                             <a
@@ -1356,7 +1349,6 @@
                                 class="project-link">
 
                                 View GitHub
-
                                 <i class="bi bi-arrow-up-right"></i>
 
                             </a>
@@ -1366,49 +1358,38 @@
                     </div>
 
 
-                    <!-- DISASTER ALERT -->
+                    <!-- 9. DISASTER ALERT -->
 
-                    <div
-                        class="col-md-6 project-item"
-                        data-category="python cloud">
+                    <div class="col-md-6 project-item"
+                         data-category="python cloud">
 
                         <article class="project-card">
 
                             <div class="project-art art-orange">
-
                                 <i class="bi bi-bell"></i>
-
                                 <span>DISASTER ALERT SYSTEM</span>
-
                             </div>
 
-                            <h3>Disaster Alert System</h3>
+                            <h3>DisAlert – Disaster Alert System</h3>
 
                             <p>
-
-                                Cloud-based emergency notification
-                                application using Python and
-                                AWS services.
-
+                                A cloud-based emergency notification
+                                application using Python and AWS services
+                                to support incident reporting and
+                                emergency alert workflows.
                             </p>
 
                             <div class="project-result">
-
-                                <strong>AWS</strong>
-
-                                <span>
-                                    Cloud-based alert workflow
-                                </span>
-
+                                <strong>AWS Cloud</strong>
+                                <span>Cloud-based alert workflow</span>
                             </div>
 
                             <div class="skill-tags">
-
                                 <span>Python</span>
                                 <span>SNS</span>
                                 <span>Lambda</span>
                                 <span>S3</span>
-
+                                <span>IAM</span>
                             </div>
 
                             <a
@@ -1417,8 +1398,7 @@
                                 rel="noopener noreferrer"
                                 class="project-link">
 
-                                View Repository
-
+                                View Project
                                 <i class="bi bi-arrow-up-right"></i>
 
                             </a>
@@ -1428,49 +1408,87 @@
                     </div>
 
 
-                    <!-- HOSPITAL PATIENT ANALYSIS -->
+                    <!-- 10. CLOUD ATTENDANCE -->
 
-                    <div
-                        class="col-md-6 project-item"
-                        data-category="analytics">
+                    <div class="col-md-6 project-item"
+                         data-category="cloud">
 
                         <article class="project-card">
 
                             <div class="project-art art-cyan">
+                                <i class="bi bi-cloud-check"></i>
+                                <span>AWS CLOUD DEPLOYMENT</span>
+                            </div>
 
+                            <h3>CloudAttend – AWS Attendance App</h3>
+
+                            <p>
+                                An AWS-focused attendance application
+                                repository demonstrating cloud deployment
+                                configuration and application delivery
+                                workflow.
+                            </p>
+
+                            <div class="project-result">
+                                <strong>AWS &amp; CI/CD</strong>
+                                <span>Cloud deployment workflow</span>
+                            </div>
+
+                            <div class="skill-tags">
+                                <span>AWS</span>
+                                <span>CI/CD</span>
+                                <span>BuildSpec</span>
+                                <span>AppSpec</span>
+                            </div>
+
+                            <a
+                                href="https://github.com/chaudhari2004/Attendence-app-aws"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="project-link">
+
+                                View Project
+                                <i class="bi bi-arrow-up-right"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- 11. HOSPITAL PATIENT ANALYSIS -->
+
+                    <div class="col-md-6 project-item"
+                         data-category="analytics">
+
+                        <article class="project-card">
+
+                            <div class="project-art art-cyan">
                                 <i class="bi bi-hospital"></i>
-
                                 <span>HOSPITAL DATA ANALYSIS</span>
-
                             </div>
 
                             <h3>Hospital Patient Analysis</h3>
 
                             <p>
-
-                                SQL-based healthcare analysis project
+                                A SQL-based healthcare analysis project
                                 using joins, aggregations and queries
-                                to explore patient data.
-
+                                to explore patient data and extract
+                                useful insights.
                             </p>
 
                             <div class="project-result">
-
                                 <strong>MySQL</strong>
-
-                                <span>
-                                    Query-driven analysis
-                                </span>
-
+                                <span>Query-driven data analysis</span>
                             </div>
 
                             <div class="skill-tags">
-
                                 <span>MySQL</span>
+                                <span>SQL</span>
                                 <span>Joins</span>
                                 <span>CTEs</span>
                                 <span>Aggregations</span>
-
                             </div>
 
                             <a
@@ -1480,7 +1498,6 @@
                                 class="project-link">
 
                                 View GitHub
-
                                 <i class="bi bi-arrow-up-right"></i>
 
                             </a>
@@ -1550,7 +1567,6 @@
                             <div class="cgpa">
 
                                 <strong>7.43</strong>
-
                                 <span>/ 10 CGPA</span>
 
                             </div>
@@ -1675,7 +1691,6 @@
                             class="btn btn-primary-custom mt-3">
 
                             Send an Email
-
                             <i class="bi bi-arrow-up-right"></i>
 
                         </a>
@@ -1697,7 +1712,6 @@
                                 <span>
 
                                     <small>EMAIL</small>
-
                                     chaudharivivek2004@gmail.com
 
                                 </span>
@@ -1719,7 +1733,6 @@
                                 <span>
 
                                     <small>LINKEDIN</small>
-
                                     Professional Profile
 
                                 </span>
@@ -1741,7 +1754,6 @@
                                 <span>
 
                                     <small>GITHUB</small>
-
                                     My Repositories
 
                                 </span>
@@ -1772,7 +1784,6 @@
             <span>
 
                 © <span id="year"></span> Vivek Chaudhari.
-
                 All Rights Reserved.
 
             </span>
